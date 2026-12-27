@@ -14,8 +14,8 @@ colunas = [
     'Q006'  # Faixa de renda familiar no questionário socioeconômico do ENEM
 ]
 
-# Ler o arquivo oficial separado por ';' (encoding latin1 é o padrão do INEP)
-df = pd.read_csv('dados/Selec_AL.txt', sep=';', encoding='latin1', usecols=colunas)
+# Ler o arquivo oficial separado por ';' (enconding=utf-8é o padrão do INEP)
+df = pd.read_csv('dados/Selec_AL.txt', sep=';', encoding='utf-8', usecols=colunas)
 
 print(f"Total de inscritos encontrados em Alagoas: {len(df)}")
 
